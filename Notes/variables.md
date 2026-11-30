@@ -1,0 +1,1 @@
+python is high level ,Intepreted general purpose programming language
