@@ -37,4 +37,18 @@ def calculate_mean(marks):
 print(calculate_mean(marks))
 
 
+import statistics
+
+marks = [85, 72, 91, 68, 77, 95, 80, 88, 60, 74]
+
+result = statistics.median(marks)
+
+print("Median:", result)
+
+marks = [15, 25, 35, 45, 55]
+
+sorted_dataset_1=marks.sort()
+median_value=statistics.median(marks)
+print(median_value)
+
 
