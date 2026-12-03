@@ -52,3 +52,8 @@ median_value=statistics.median(marks)
 print(median_value)
 
 
+
+marks = [10, 20, 30, 40, 50]
+
+print(statistics.variance(marks))
+print(statistics.pvariance(marks))
